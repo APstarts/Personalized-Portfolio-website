@@ -1,0 +1,127 @@
+# Anurag Pal — Full Profile & Technical Reference
+
+> Anurag Pal is a Chartered Accountant who combines rigorous financial, audit, and compliance domain knowledge with Rust systems programming, private local AI agent runtimes, automated reconciliation pipelines, and full-stack web & mobile application development.
+
+- **Website:** https://me.caanuragpal.com/
+- **Status:** Available for opportunities
+- **Email:** connect.anuragpal@outlook.com
+- **GitHub:** https://github.com/apstarts
+- **LinkedIn:** https://www.linkedin.com/in/anuragpal27
+- **X (Twitter):** https://x.com/CA_Anurag_Pal
+
+---
+
+## Summary / Biography
+
+Anurag Pal is a Chartered Accountant with an enduring focus on systems programming, AI engineering, and full-stack software development. His engineering journey began on the audit floor. Frustrated by traditional, high-risk sampling methods, he built custom automated tools — including 3-way inventory and purchase reconcilers, WMS dispatch vs. stock ledger checkers, creditor aging pipelines, and Indian Tax Deducted at Source (TDS) compliance validators — enabling 100% data verification across large transaction volumes.
+
+Expanding into deep learning and natural language processing, he constructed decoder-only GPT-style Transformers and Byte-Pair Encoding (BPE) tokenizers from first principles, as well as private local LLM extraction pipelines with JSON schema enforcement for earnings call transcripts.
+
+Today, he specializes in systems programming in Rust — engineering autonomous agent runtimes with dynamic planning and semantic context compaction, native desktop applications with Slint UI, and cross-platform web and mobile systems.
+
+---
+
+## Services & Delivery Pillars
+
+### 1. Financial & Audit Automation
+Bespoke reconciliation engines, automated 3-way invoice/GRN/ledger matching, Tally ERP / TDL integrations, and tax compliance automation (TDS) that eliminate hundreds of hours of manual spreadsheet reconciliation.
+
+### 2. Private Local AI & Agent Runtimes
+Self-hosted, on-premise local LLMs and small language models (Ollama, Llama 3, Qwen, DeepSeek) and autonomous agent harnesses with strict JSON schema enforcement to parse earnings calls and financial filings with zero cloud data leakage.
+
+### 3. Web & Cross-Platform Mobile
+Full-stack server-side rendered (Next.js) web applications and cross-platform mobile apps (React Native Expo) powered by unified TypeScript APIs and PostgreSQL databases.
+
+### 4. High-Performance Native Systems
+Ultra-fast native desktop applications (Rust + Slint UI), high-throughput data processing pipelines, and deterministic CLI developer tooling with minimal memory footprint.
+
+---
+
+## Production Case Studies
+
+### 3-Way Inventory & GRN Reconciler (Production Engine)
+- **What it does:** Automated matching pipeline cross-verifying ERP purchase registers, warehouse Goods Receipt Notes (GRN), and physical stock ledgers.
+- **Outcomes addressed:** Automatically detects rate discrepancies, unrecorded liabilities, and inventory shrinkage while enabling full-population verification rather than sampling.
+- **Stack / Domains:** Node.js, Python, WMS Integration, Internal Controls, Variance Analysis.
+
+### Private Local LLM Financial Intelligence (Privacy-Safe AI)
+- **What it does:** On-premise financial extraction pipeline running local SLMs (Llama 3 / Qwen via Ollama) with strict JSON schema constraints.
+- **Outcomes addressed:** Extracts structured metrics, management guidance, and risks from earnings call transcript PDFs without cloud API costs or sensitive data leaving the premise.
+- **Stack / Domains:** Python, Ollama, Local LLMs, JSON Schema, Financial Analytics.
+
+### Creditor Audit & TDS Compliance Suite (Compliance Pipeline)
+- **What it does:** Automated batch verification tool for vendor ledger aging, statement confirmations, and Indian Tax Deducted at Source (TDS) rate validation.
+- **Outcomes addressed:** Flags statutory non-compliance and unbilled liabilities prior to annual financial closing.
+- **Stack / Domains:** Python, Tax Auditing, TDS Compliance, Tally ERP / TDL, Automation.
+
+### Unified Web & Mobile Goal Ecosystem (Dual-Stack App)
+- **What it does:** Production-grade productivity platform combining a Next.js SSR web application and a synchronized React Native Expo mobile app.
+- **Outcomes addressed:** Provides a consistent cross-device experience backed by a unified TypeScript API and authentication architecture.
+- **Stack / Domains:** Next.js, React Native Expo, TypeScript, REST APIs, PostgreSQL.
+
+---
+
+## Featured Open Source Projects
+
+### Autonomous Rust Agent Runtime
+- **Repository:** https://github.com/APstarts/Custom-Agent-Harness-for-local-coding-agent
+- **Summary:** High-performance local AI agent runtime engineered in Rust with Tokio. Implements 3-phase orchestration (Plan, Execute, Synthesize), proactive token compaction (reducing 14+ messages to 5), reasoning fallback for local SLMs (Qwen/DeepSeek), and sandboxed execution.
+- **Tags:** Rust, Tokio, Async, Ollama / Local LLMs, Agentic AI.
+
+### Nano-GPT Transformer from Scratch
+- **Repository:** https://github.com/APstarts/learning-to-build-nano-GPT
+- **Summary:** Ground-up implementation of a decoder-only GPT Transformer architecture in PyTorch. Includes multi-head causal self-attention, residual connections, layer normalization, position embeddings, and autoregressive text generation.
+- **Tags:** Python, PyTorch, Transformers, Deep Learning, NLP.
+
+### Byte-Pair Encoding Tokenizer
+- **Repository:** https://github.com/APstarts/Byte-Pair-Encoding-built-from-scratch-
+- **Summary:** Custom BPE tokenizer built from first principles in Python. Implements byte-level vocabulary training, pair frequency extraction, merge rule persistence, and optimized encoding/decoding pipelines for LLMs.
+- **Tags:** Python, Tokenization, BPE, LLM Foundations.
+
+### Audit Sampling Risk Calculator
+- **Live Tool:** https://apstarts.github.io/Audit-Sampling-Calculator/
+- **Repository:** https://github.com/APstarts/Audit-Sampling-Calculator
+- **Summary:** Specialized financial auditing web tool to calculate statistically sound sample sizes for internal control testing and substantive tests of details based on population size, risk levels, tolerable error, and expected deviations.
+- **Tags:** JavaScript, Audit Analytics, Internal Controls, FinTech.
+
+### Native Desktop GUI Application
+- **Repository:** https://github.com/APstarts/Native-Desktop-Todo-App
+- **Summary:** Cross-platform native desktop productivity app engineered with Rust and the Slint UI declarative GUI framework, featuring low memory overhead, fluid animations, and local persistence.
+- **Tags:** Rust, Slint UI, Desktop GUI, Systems.
+
+### Next.js SSR Content Platform
+- **Live Demo:** https://nextjs-blog-app-sooty.vercel.app
+- **Repository:** https://github.com/APstarts/nextjs-blog-app
+- **Summary:** Full-stack server-side rendered (SSR) web application built with Next.js, React, and TypeScript. Optimized for Core Web Vitals, dynamic routing, SEO performance, responsive layouts, and edge delivery.
+- **Tags:** Next.js, TypeScript, React, Tailwind CSS, Vercel.
+
+---
+
+## Skills & Technical Matrix
+
+- **Systems & Native Engineering:** Rust, Tokio (async runtime), Slint UI, deterministic CLI tooling, Linux, Git.
+- **AI, LLMs & Agent Runtimes:** Python, PyTorch, Transformers (GPT architecture from scratch), BPE tokenization, Ollama / Local SLMs (Llama 3, Qwen, DeepSeek), autonomous agent orchestration, JSON schema enforcement, context compaction.
+- **Full-Stack Web, Mobile & Data:** TypeScript, Next.js (SSR), React, React Native Expo, Node.js, Express, REST APIs, Tailwind CSS, PostgreSQL, SQLite, Vercel.
+- **Finance, Audit & ERP Domain:** Chartered Accountancy, Financial Auditing, Internal Controls, 3-Way Reconciliation (PO / GRN / Ledger), Variance Analysis, Tally ERP / TDL, WMS Integration, Indian TDS Tax Compliance.
+
+---
+
+## Frequently Asked Questions
+
+**Who is Anurag Pal?**
+Anurag Pal is a Chartered Accountant who combines financial auditing and compliance expertise with Rust systems programming, private local AI engineering, automated reconciliation pipelines, and full-stack web and mobile development.
+
+**What problems does Anurag Pal solve for finance and audit teams?**
+He replaces error-prone manual spreadsheet sampling with deterministic, automated software — including 3-way purchase/GRN/inventory reconcilers, WMS dispatch vs. stock ledger checks, vendor aging and confirmation pipelines, Tally ERP integrations, and Indian TDS compliance validators for full-population verification.
+
+**How does Anurag Pal build privacy-safe AI for financial documents?**
+He deploys self-hosted local language models (such as Llama 3, Qwen, and DeepSeek via Ollama) paired with strict JSON schema enforcement to extract metrics, guidance, and risk signals from earnings call transcripts and financial filings entirely on-premise, avoiding cloud API costs and external data exposure.
+
+**What open-source AI and systems software has Anurag Pal built?**
+His public GitHub portfolio includes an Autonomous Rust Agent Runtime with Tokio and proactive token compaction, a ground-up PyTorch Nano-GPT Transformer, a first-principles Byte-Pair Encoding (BPE) tokenizer, a Rust + Slint native desktop application, an interactive Audit Sampling Risk Calculator, and a Next.js SSR content platform.
+
+**Is Anurag Pal available for engineering roles or consulting?**
+Yes. Anurag Pal is currently available for opportunities spanning Rust systems engineering, private local AI and agent runtimes, financial/audit automation, and full-stack web & mobile development. Contact him at connect.anuragpal@outlook.com or via LinkedIn, GitHub, and X.
+
+**How can I verify or connect with Anurag Pal?**
+Email: connect.anuragpal@outlook.com | LinkedIn: https://www.linkedin.com/in/anuragpal27 | GitHub: https://github.com/apstarts | X: https://x.com/CA_Anurag_Pal | Website: https://me.caanuragpal.com/

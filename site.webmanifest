@@ -1,0 +1,16 @@
+{
+  "name": "Anurag Pal — Chartered Accountant",
+  "short_name": "Anurag Pal",
+  "description": "Portfolio of Anurag Pal, Chartered Accountant building Rust systems, private local AI agent runtimes, financial audit automation, and full-stack web & mobile apps.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#FAF8F4",
+  "icons": [
+    {
+      "src": "public/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

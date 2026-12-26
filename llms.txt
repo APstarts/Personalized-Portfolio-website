@@ -1,0 +1,40 @@
+# Anurag Pal
+
+> Chartered Accountant bridging rigorous financial and audit domain expertise with Rust systems programming, private local AI agent runtimes, automated reconciliation pipelines, and full-stack web & mobile applications.
+
+Canonical site: https://me.caanuragpal.com/
+Full context file: https://me.caanuragpal.com/llms-full.txt
+Email: connect.anuragpal@outlook.com
+GitHub: https://github.com/apstarts
+LinkedIn: https://www.linkedin.com/in/anuragpal27
+X (Twitter): https://x.com/CA_Anurag_Pal
+
+## Core Capabilities
+
+- [Financial & Audit Automation](https://me.caanuragpal.com/#services): Bespoke 3-way invoice/GRN/ledger reconciliation engines, WMS dispatch vs. stock ledger checkers, creditor aging pipelines, Tally ERP / TDL integrations, and Indian TDS tax compliance validators enabling 100% population verification.
+- [Private Local AI & Agent Runtimes](https://me.caanuragpal.com/#services): On-premise local LLMs/SLMs (Ollama, Llama 3, Qwen, DeepSeek) and autonomous agent harnesses with strict JSON schema enforcement for parsing earnings calls and financial filings with zero cloud data leakage.
+- [Web & Cross-Platform Mobile](https://me.caanuragpal.com/#services): Server-side rendered Next.js web applications and synchronized React Native Expo mobile apps backed by unified TypeScript APIs and PostgreSQL.
+- [High-Performance Native Systems](https://me.caanuragpal.com/#services): Native desktop apps engineered in Rust with Slint UI, high-throughput data processing pipelines, and deterministic CLI tooling.
+
+## Production Case Studies
+
+- [3-Way Inventory & GRN Reconciler](https://me.caanuragpal.com/#solutions): Automated matching across ERP purchase registers, warehouse Goods Receipt Notes (GRN), and physical stock ledgers to detect rate discrepancies, unrecorded liabilities, and inventory shrinkage.
+- [Private Local LLM Financial Intelligence](https://me.caanuragpal.com/#solutions): On-premise SLM pipeline (Llama 3 / Qwen via Ollama) with strict JSON schema constraints extracting metrics, guidance, and risks from earnings call transcript PDFs.
+- [Creditor Audit & TDS Compliance Suite](https://me.caanuragpal.com/#solutions): Batch verification for vendor ledger aging, statement confirmations, and Indian Tax Deducted at Source (TDS) rate validation before annual closing.
+- [Unified Web & Mobile Goal Ecosystem](https://me.caanuragpal.com/#solutions): Synchronized Next.js SSR web app and React Native Expo mobile app sharing a unified TypeScript backend and PostgreSQL database.
+
+## Featured Open Source Projects
+
+- [Autonomous Rust Agent Runtime](https://github.com/APstarts/Custom-Agent-Harness-for-local-coding-agent): Rust + Tokio local AI agent runtime with 3-phase orchestration (Plan, Execute, Synthesize), proactive token compaction (14+ messages to 5), reasoning fallback for Qwen/DeepSeek SLMs, and sandboxed execution.
+- [Nano-GPT Transformer from Scratch](https://github.com/APstarts/learning-to-build-nano-GPT): Ground-up PyTorch decoder-only GPT Transformer featuring multi-head causal self-attention, residual connections, layer normalization, position embeddings, and autoregressive generation.
+- [Byte-Pair Encoding Tokenizer](https://github.com/APstarts/Byte-Pair-Encoding-built-from-scratch-): First-principles byte-level BPE tokenizer in Python with vocabulary training, pair frequency extraction, merge rule persistence, and fast encode/decode pipelines.
+- [Audit Sampling Risk Calculator](https://apstarts.github.io/Audit-Sampling-Calculator/): Interactive financial auditing tool computing statistically sound sample sizes for internal control and substantive testing ([source](https://github.com/APstarts/Audit-Sampling-Calculator)).
+- [Native Desktop GUI Application](https://github.com/APstarts/Native-Desktop-Todo-App): Cross-platform native desktop productivity app built in Rust with the Slint UI declarative framework and local persistence.
+- [Next.js SSR Content Platform](https://nextjs-blog-app-sooty.vercel.app): Full-stack Next.js, React, TypeScript, and Tailwind CSS SSR platform optimized for Core Web Vitals and SEO ([source](https://github.com/APstarts/nextjs-blog-app)).
+
+## Optional
+
+- [About Anurag Pal](https://me.caanuragpal.com/#about): Career narrative from the audit floor to systems programming in Rust and AI engineering.
+- [Skills & Technical Matrix](https://me.caanuragpal.com/#skills): Core technologies across Rust, Python/PyTorch, autonomous agents, full-stack TypeScript, databases, and financial auditing.
+- [Frequently Asked Questions](https://me.caanuragpal.com/#faq): Concise answers on capabilities, privacy-safe local AI, financial automation, and collaboration.
+- [Contact](https://me.caanuragpal.com/#contact): Direct contact channels and availability.
