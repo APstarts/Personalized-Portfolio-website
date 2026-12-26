@@ -126,11 +126,11 @@ document.querySelectorAll(".copy-email-btn").forEach((btn) => {
 // ==========================================================================
 const typeWriterElement = document.querySelector(".typewriter-text");
 const phrases = [
-    "Autonomous AI Agents in Rust & Financial Automation",
-    "Engineering LLMs & Transformers from Scratch",
-    "Private Local SLMs with JSON Schema Enforcement",
-    "3-Way Reconciliation & Statutory TDS Automation",
-    "Full-Stack Next.js, Expo & Native Slint UI",
+    "Turning broken manual processes into working software",
+    "Closing audit & control gaps with custom scripts & tools",
+    "Building private local AI agents for sensitive documents",
+    "Replacing spreadsheet workarounds with reliable automation",
+    "Web, mobile & desktop apps grounded in real operations",
 ];
 
 if (typeWriterElement && !prefersReducedMotion) {
